@@ -101,4 +101,4 @@ The Debian installers for the examples and prototypes will be generated in the `
 Contributing
 ------------
 
-Contributing to the Applications for Eclipse Kura™ is fun and easy! To start contributing you can follow our guide [here](CONTRIBUTING.md).
+Contributing to the Applications for Eclipse Kura™ is fun and easy! To start contributing you can follow our guide [here](https://github.com/eclipse-kura/.github/blob/main/CONTRIBUTING.md).
